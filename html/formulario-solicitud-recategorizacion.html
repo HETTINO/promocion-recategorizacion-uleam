@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Solicitud de Recategorización Docente</title>
+  <link rel="stylesheet" href="../css/formulario-solicitud-recategorizacion.css" />
+</head>
+<body>
+  <div class="form-container">
+    <h2>Solicitud de Recategorización Docente</h2>
+    <form id="formRecategorizacion" novalidate>
+      <label for="nombre">Nombre completo:</label>
+      <input type="text" id="nombre" name="nombre" />
+      <span class="error" id="errorNombre"></span>
+
+      <label for="cedula">Cédula de identidad:</label>
+      <input type="text" id="cedula" name="cedula" />
+      <span class="error" id="errorCedula"></span>
+
+      <label for="facultad">Facultad o unidad académica:</label>
+      <input type="text" id="facultad" name="facultad" />
+      <span class="error" id="errorFacultad"></span>
+
+      <label for="categoriaActual">Categoría actual:</label>
+      <input type="text" id="categoriaActual" name="categoriaActual" />
+      <span class="error" id="errorCategoriaActual"></span>
+
+      <label for="tiempoCategoria">Tiempo en la categoría actual (años):</label>
+      <input type="number" id="tiempoCategoria" name="tiempoCategoria" min="0" />
+      <span class="error" id="errorTiempoCategoria"></span>
+
+      <label for="justificacion">Justificación de la recategorización:</label>
+      <textarea id="justificacion" name="justificacion"></textarea>
+      <span class="error" id="errorJustificacion"></span>
+      <br>
+      <a href="carga-documentos.html">Continuar con carga de documentos</a>
+
+
+      <button type="submit">Enviar solicitud</button>
+    </form>
+    <div id="mensajeExito"></div>
+  </div>
+
+  <script src="../js/formulario-solicitud-recategorizacion.js"></script>
+</body>
+</html>

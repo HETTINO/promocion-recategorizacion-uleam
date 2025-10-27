@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Solicitud de Promoción Docente</title>
+  <link rel="stylesheet" href="../css/formulario-solicitud-promocion.css" />
+</head>
+<body>
+  <div class="form-container">
+    <h2>Solicitud de Promoción Docente</h2>
+    <form id="formPromocion" novalidate>
+      <label for="nombre">Nombre completo:</label>
+      <input type="text" id="nombre" name="nombre" />
+      <span class="error" id="errorNombre"></span>
+
+      <label for="cedula">Cédula de identidad:</label>
+      <input type="text" id="cedula" name="cedula" />
+      <span class="error" id="errorCedula"></span>
+
+      <label for="facultad">Facultad:</label>
+      <input type="text" id="facultad" name="facultad" />
+      <span class="error" id="errorFacultad"></span>
+
+      <label for="categoriaActual">Categoría actual:</label>
+      <input type="text" id="categoriaActual" name="categoriaActual" />
+      <span class="error" id="errorCategoriaActual"></span>
+
+      <label for="categoriaAspirada">Categoría a la que aspira:</label>
+      <input type="text" id="categoriaAspirada" name="categoriaAspirada" />
+      <span class="error" id="errorCategoriaAspirada"></span>
+
+      <label for="dedicacion">Régimen de dedicación:</label>
+      <select id="dedicacion" name="dedicacion">
+        <option value="">Seleccione</option>
+        <option value="Tiempo completo">Tiempo completo</option>
+        <option value="Medio tiempo">Medio tiempo</option>
+      </select>
+      <span class="error" id="errorDedicacion"></span>
+
+      <label for="fechaIngreso">Fecha de ingreso a la categoría actual:</label>
+      <input type="date" id="fechaIngreso" name="fechaIngreso" />
+      <span class="error" id="errorFechaIngreso"></span>
+
+      <label for="observaciones">Observaciones (opcional):</label>
+      <textarea id="observaciones" name="observaciones"></textarea>
+      <br>
+      <a href="carga-documentos.html">Continuar con carga de documentos</a>
+
+      <button type="submit">Enviar solicitud</button>
+    </form>
+    <div id="mensajeExito"></div>
+  </div>
+
+  <script src="../js/formulario-solicitud-promocion.js"></script>
+</body>
+</html>

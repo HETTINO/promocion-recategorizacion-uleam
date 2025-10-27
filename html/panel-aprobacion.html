@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aprobación Final - ULEAM</title>
+  <link rel="stylesheet" href="../css/panel-aprobacion.css" />
+</head>
+<body>
+  <header>
+    <h1>Panel de Aprobación Final</h1>
+    <nav>
+      <a href="#">Solicitudes</a>
+      <a href="historial-solicitudes.html">Historial institucional</a>
+      <a href="../index.html">Cerrar sesión</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="resumen">
+      <h2>Resumen de la Solicitud</h2>
+      <p><strong>ID:</strong> 101</p>
+      <p><strong>Docente:</strong> María López</p>
+      <p><strong>Tipo:</strong> Promoción</p>
+      <p><strong>Categoría actual:</strong> Auxiliar 1</p>
+      <p><strong>Categoría solicitada:</strong> Principal 2</p>
+    </section>
+
+    <section id="documentos">
+      <h2>Documentos Adjuntos</h2>
+      <ul>
+        <li><a href="#">Título académico.pdf</a></li>
+        <li><a href="#">Informe de actividades.pdf</a></li>
+      </ul>
+    </section>
+
+    <section id="observaciones">
+      <h2>Observaciones del Revisor</h2>
+      <p>La docente cumple con los requisitos establecidos en el reglamento vigente.</p>
+    </section>
+
+    <section id="acciones">
+      <h2>Decisión Final</h2>
+      <textarea id="resolucion" rows="4" placeholder="Escriba la resolución o comentario final..."></textarea>
+      <div class="botones">
+        <button onclick="aprobar()">Aprobar</button>
+        <button onclick="rechazar()">Rechazar</button>
+        <button onclick="solicitarInfo()">Solicitar más información</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="../js/panel-aprobacion.js"></script>
+</body>
+</html>

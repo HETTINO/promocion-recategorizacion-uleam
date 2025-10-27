@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carga de Documentos - ULEAM</title>
+  <link rel="stylesheet" href="../css/carga-documentos.css" />
+</head>
+<body>
+  <div class="upload-container">
+    <h2>Carga de Documentos</h2>
+
+    <form id="documentoForm">
+      <label for="tipoDoc">Tipo de documento:</label>
+      <select id="tipoDoc" required>
+        <option value="">Seleccione</option>
+        <option value="Título académico">Título académico</option>
+        <option value="Certificado de cursos">Certificado de cursos</option>
+        <option value="Publicación científica">Publicación científica</option>
+        <option value="Informe de actividades">Informe de actividades</option>
+      </select>
+
+      <label for="archivo">Archivo PDF:</label>
+      <input type="file" id="archivo" accept=".pdf" required />
+
+      <label for="comentario">Comentario (opcional):</label>
+      <textarea id="comentario" rows="4" placeholder="Observaciones sobre el documento..."></textarea>
+
+      <button type="submit">Enviar documento</button>
+    </form>
+
+    <div id="mensajeEnvio"></div>
+  </div>
+
+  <script src="../js/carga-documentos.js"></script>
+</body>
+</html>

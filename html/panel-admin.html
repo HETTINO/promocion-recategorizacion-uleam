@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panel del Administrador - ULEAM</title>
+  <link rel="stylesheet" href="../css/panel-admin.css" />
+</head>
+<body>
+  <header>
+    <h1>Panel del Administrador</h1>
+    <nav>
+      <a href="#">Usuarios</a>
+      <a href="#">Criterios</a>
+      <a href="#">Reportes</a>
+      <a href="../index.html">Cerrar sesión</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="usuarios">
+      <h2>Gestión de Usuarios</h2>
+      <input type="text" id="nuevoUsuario" placeholder="Correo institucional" />
+      <button onclick="agregarUsuario()">Agregar</button>
+      <ul id="listaUsuarios"></ul>
+    </section>
+
+    <section id="criterios">
+      <h2>Criterios por Categoría</h2>
+      <select id="categoria">
+        <option value="Auxiliar">Auxiliar</option>
+        <option value="Principal">Principal</option>
+      </select>
+      <textarea id="criterioTexto" rows="4" placeholder="Describa los criterios..."></textarea>
+      <button onclick="guardarCriterio()">Guardar criterio</button>
+    </section>
+
+    <section id="reportes">
+      <h2>Reportes</h2>
+      <button onclick="generarReporte()">Generar reporte institucional</button>
+      <div id="resultadoReporte"></div>
+    </section>
+  </main>
+
+  <script src="../js/panel-admin.js"></script>
+</body>
+</html>

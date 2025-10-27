@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panel del Revisor - ULEAM</title>
+  <link rel="stylesheet" href="../css/panel-revisor.css" />
+</head>
+<body>
+  <header>
+    <h1>Panel del Revisor Académico</h1>
+    <nav>
+      <a href="historial-solicitudes.html">Historial de revisiones</a>
+      <a href="../index.html">Cerrar sesión</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Solicitudes pendientes</h2>
+
+    <label for="filtroFacultad">Filtrar por facultad:</label>
+    <select id="filtroFacultad">
+      <option value="">Todas</option>
+      <option value="Ingeniería">Ingeniería</option>
+      <option value="Educación">Educación</option>
+      <option value="Salud">Salud</option>
+    </select>
+
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Docente</th>
+          <th>Tipo</th>
+          <th>Facultad</th>
+          <th>Acciones</th>
+        </tr>
+      </thead>
+      <tbody id="tablaRevisor">
+        <!-- Se llena con JS -->
+      </tbody>
+    </table>
+  </main>
+
+  <script src="../js/panel-revisor.js"></script>
+</body>
+</html>

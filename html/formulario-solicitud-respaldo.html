@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Formulario de Solicitud - ULEAM</title>
+  <link rel="stylesheet" href="../css/formulario-solicitud.css" />
+</head>
+<body>
+  <div class="form-container">
+    <h2>Formulario de Solicitud</h2>
+
+    <form id="solicitudForm">
+      <label for="tipo">Tipo de solicitud:</label>
+      <select id="tipo" required>
+        <option value="">Seleccione</option>
+        <option value="Promoción">Promoción</option>
+        <option value="Recategorización">Recategorización</option>
+      </select>
+
+      <label for="categoriaActual">Categoría actual:</label>
+      <input type="text" id="categoriaActual" placeholder="Ej. Auxiliar 1" required />
+
+      <label for="categoriaSolicitada">Categoría solicitada:</label>
+      <input type="text" id="categoriaSolicitada" placeholder="Ej. Principal 2" required />
+
+      <label for="justificacion">Justificación:</label>
+      <textarea id="justificacion" rows="5" placeholder="Explique los motivos de su solicitud..." required></textarea>
+
+      <button type="submit">Guardar solicitud</button>
+    </form>
+    <br> 
+    <a href="carga-documentos.html">Continuar con carga de documentos</a>
+
+    <div id="mensajeExito"></div>
+  </div>
+
+  <script src="../js/formulario-solicitud.js"></script>
+</body>
+</html>
