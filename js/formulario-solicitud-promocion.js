@@ -1,7 +1,6 @@
 document.getElementById("formPromocion").addEventListener("submit", function (e) {
   e.preventDefault();
 
-  // Captura de campos
   const nombre = document.getElementById("nombre").value.trim();
   const cedula = document.getElementById("cedula").value.trim();
   const facultad = document.getElementById("facultad").value.trim();
@@ -10,11 +9,9 @@ document.getElementById("formPromocion").addEventListener("submit", function (e)
   const dedicacion = document.getElementById("dedicacion").value;
   const fechaIngreso = document.getElementById("fechaIngreso").value;
 
-  // Expresiones regulares
   const soloLetras = /^[A-Za-zÁÉÍÓÚáéíóúÑñ\s]+$/;
   const cedulaValida = /^[0-2][0-9]{9}$/;
 
-  // Limpieza de errores
   const errores = {
     nombre: "errorNombre",
     cedula: "errorCedula",
@@ -64,7 +61,31 @@ document.getElementById("formPromocion").addEventListener("submit", function (e)
   }
 
   if (valido) {
-    document.getElementById("mensajeExito").textContent = "✅ Solicitud enviada correctamente.";
+    const datosFormulario = {
+      nombre: nombre,
+      cedula: cedula,
+      facultad: facultad,
+      categoriaActual: categoriaActual,
+      categoriaAspirada: categoriaAspirada,
+      dedicacion: dedicacion,
+      fechaIngreso: fechaIngreso
+    };
+
+    const gestor = new DataManager();
+    const solicitudGuardada = gestor.guardarSolicitud(datosFormulario);
+
+    const mensajeDiv = document.getElementById("mensajeExito");
+    mensajeDiv.innerHTML = "";
+    mensajeDiv.classList.add("mensaje-exito");
+    
+    mensajeDiv.innerHTML = `
+      <h4>✅ Solicitud Guardada</h4>
+      <p><strong>ID:</strong> ${solicitudGuardada.id}</p>
+      <p><strong>Fecha:</strong> ${solicitudGuardada.fecha}</p>
+      <p><strong>Estado:</strong> ${solicitudGuardada.estado}</p>
+      <p>Los datos se guardaron.</p>
+    `;
+    
     this.reset();
   }
 });

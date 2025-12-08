@@ -47,3 +47,36 @@ a {
   color: #c00;
   text-decoration: underline;
 }
+/* Agregar al final de historial-solicitudes.css */
+
+.botones-exportacion {
+  display: flex;
+  gap: 15px;
+  margin: 20px 0;
+  justify-content: center;
+}
+
+.boton-exportar {
+  background-color: #A6192E;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s;
+}
+
+.boton-exportar:hover {
+  background-color: #8E1628;
+}
+
+.descargar-xml {
+  color: #A6192E;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.descargar-xml:hover {
+  text-decoration: underline;
+}

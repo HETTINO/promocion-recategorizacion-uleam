@@ -8,7 +8,7 @@ body {
 .form-container {
   max-width: 600px;
   margin: 50px auto;
-  background-color: #fff;
+  background-color: #96cfef;
   padding: 30px;
   border-radius: 10px;
   box-shadow: 0 0 10px rgba(0,0,0,0.1);
@@ -40,7 +40,7 @@ button {
   margin-top: 25px;
   width: 100%;
   padding: 12px;
-  background-color: #A6192E;
+  background-color: #000000;
   color: white;
   border: none;
   border-radius: 6px;
@@ -65,4 +65,24 @@ button:hover {
   color: green;
   font-weight: bold;
   text-align: center;
+}
+/* Agregar al final de formulario-solicitud-promocion.css */
+
+.mensaje-exito {
+  background-color: #d4edda;
+  border: 1px solid #c3e6cb;
+  border-radius: 5px;
+  color: #155724;
+  margin: 20px 0;
+  padding: 15px;
+}
+
+.mensaje-exito h4 {
+  color: #155724;
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.mensaje-exito p {
+  margin: 5px 0;
 }
